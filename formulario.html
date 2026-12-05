@@ -1,43 +1,27 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Game-On - Inicio</title>
-  <link rel="stylesheet" href="css/archivoenlace.css">
-  <link href="https://fonts.googleapis.com/css?family=Segoe UI Bold:400,400i,500,500i,700,700i,900,900i" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Game On · Tu apodo</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <link rel="icon" href="img/icon.ico">
+  <link rel="stylesheet" href="arcade/arcade.css">
+  <script src="arcade/perfil.js" defer></script>
 </head>
 <body>
- 
-  <section id="hero">
-    <div class="hero-content">
-      <img src= "img/loggg.png" alt="game-on-logo" class="logo"> 
-      <h1>¡Bienvenidos a Game On!</h1>
-      <p>Aquí encontrarás las últimas noticias, análisis detallados y discusiones vibrantes sobre videojuegos, anime, manga y tecnología.</p>
-      
-      <p><button class="register-btn">Registrarse</button></p>
-      <img src="img/avatar.png" class="avatar" alt="avatar">
-      </p></div>
-        
-
-    <div class="registration-form">
-      <h2>ÚNETE</h2>
-      <form>
-        <input type="text" placeholder="Usuario" required>
-        <input type="email" placeholder="Correo Electrónico" required>
-        <input type="password" placeholder="Contraseña" required>
-        <button type="submit" class="login-btn">Iniciar Sesión</button>
-        <div class="social-login">
-          <button><img src="img/google.png" alt="google">Google</button>
-          <button><img src="img/facebook.png" alt="facebook">Facebook</button>
-        </div>
-
+  <header><a href="index.html">← Game On</a><a href="arcade.html">Ir al Arcade</a></header>
+  <main>
+    <img src="img/loggg.png" alt="Game On" width="180">
+    <h1>Elige tu apodo</h1>
+    <p>No pedimos correo ni contraseña. El apodo se guarda solo en este navegador.</p>
+    <form id="perfil">
+      <p><label for="nick">Apodo (3 a 16 caracteres)</label></p>
+      <input id="nick" minlength="3" maxlength="16" pattern="[A-Za-z0-9_ ÁÉÍÓÚÑáéíóúñ]+" required autocomplete="nickname">
+      <button>Guardar y jugar</button>
+      <p><button type="button" id="borrar">Borrar mis datos</button></p>
     </form>
-    </div>
-  </section>
-
-  <footer>
-    <p>© 2024 Game-On. Todos los derechos reservados.</p>
-  </footer>
+    <p id="estado" role="status"></p>
+  </main>
 </body>
 </html>

@@ -21,12 +21,7 @@ body {
 	
 }
 
-@font-face {
-    font-family: 'Segoe UI Bold';
-    font-style: normal;
-    font-weight: normal;
-    src: local('Segoe UI Bold'), url('Segoe UI Bold.woff') format('woff');
-    }
+
 
 h1,
 h2,
