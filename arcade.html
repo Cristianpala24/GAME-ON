@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Game On · Arcade</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'self'">
+  <link rel="icon" href="img/icon.ico">
+  <link rel="stylesheet" href="arcade/arcade.css">
+  <script type="module" src="arcade/arcade.js"></script>
+</head>
+<body>
+  <header><a href="index.html">← Game On</a><a href="formulario.html">Apodo: <strong id="apodo"></strong></a></header>
+  <main>
+    <h1>Sala Arcade</h1>
+    <nav aria-label="Juegos"><button data-juego="snake" aria-pressed="true">Snake</button><button data-juego="memoria" aria-pressed="false">Memoria</button><button data-juego="reflejos" aria-pressed="false">Reflejos</button></nav>
+    <section class="panel" id="snake">
+      <p>Puntos: <b id="s-puntos">0</b> · Récord: <b id="s-record">0</b></p>
+      <canvas id="lienzo" width="400" height="400" aria-label="Tablero de Snake"></canvas>
+      <p id="s-estado" role="status">Pulsa Jugar para comenzar.</p>
+      <button id="s-boton">Jugar</button>
+      <div class="cruceta"><button data-dir="arriba" aria-label="Arriba">▲</button><button data-dir="izquierda" aria-label="Izquierda">◀</button><button data-dir="abajo" aria-label="Abajo">▼</button><button data-dir="derecha" aria-label="Derecha">▶</button></div>
+    </section>
+    <section class="panel" id="memoria" hidden><p id="m-estado" role="status"></p><div id="tablero"></div><button id="m-boton">Reiniciar</button></section>
+    <section class="panel" id="reflejos" hidden><p>Mejor tiempo (ms): <b id="r-record"></b></p><button id="zona" class="zona"></button></section>
+    <p class="nota">Juega con pausas. No hay compras, anuncios ni rastreo; tus récords quedan en tu navegador.</p>
+  </main>
+</body>
+</html>
